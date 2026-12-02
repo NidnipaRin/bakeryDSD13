@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270" width="400" height="270">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8F1EA"/>
+      <stop offset="100%" stop-color="#EDE0F0"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1.1" fill="#8C6239" opacity="0.10"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="270" rx="20" fill="url(#bg)"/>
+  <rect width="400" height="270" rx="20" fill="url(#dots)"/>
+  <rect x="16" y="16" width="368" height="238" rx="14" fill="none" stroke="#8C6239" stroke-opacity="0.22" stroke-dasharray="6 5" stroke-width="1.5"/>
+  <!-- Plate shadow -->
+  <ellipse cx="200" cy="176" rx="92" ry="18" fill="#8C6239" opacity="0.10"/>
+  
+          <path d="M155 135 L165 174 Q200 182 235 174 L245 135 Z" fill="#EAB8A0" stroke="#8C6239" stroke-width="2.5"/>
+          <path d="M148 135 Q150 96 200 94 Q250 96 252 135 Q200 144 148 135 Z" fill="#F2C88D" stroke="#8C6239" stroke-width="2.5"/>
+          <circle cx="182" cy="116" r="7" fill="#5D5179"/>
+          <circle cx="212" cy="112" r="8" fill="#5D5179"/>
+          <circle cx="198" cy="126" r="6" fill="#5D5179"/>
+        
+  <!-- Camera / Placeholder hint pill -->
+  <g transform="translate(88, 204)">
+    <rect width="224" height="32" rx="16" fill="#FFFDF9" fill-opacity="0.9" stroke="#EAB8A0" stroke-width="1.2"/>
+    <text x="112" y="20" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#8C6239">พื้นที่ใส่รูปถ่ายขนมจริง (เปลี่ยนใน recipes.js)</text>
+  </g>
+</svg>

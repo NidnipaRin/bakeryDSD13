@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-heading: "Mali", "Anuphan", sans-serif;
+  --font-sans: "Anuphan", sans-serif;
+
+  --color-cream-50: #FDFBF7;
+  --color-cream-100: #F6EFE6;
+  --color-card: #FFFDF9;
+  --color-caramel: #8C6239;
+  --color-caramel-dark: #704C29;
+  --color-peach: #EAB8A0;
+  --color-peach-soft: #FDF0EA;
+  --color-cocoa: #4A3728;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.7;
+    color: #4A3728;
+    background-color: #FDFBF7;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+  }
+}
+
+/* ลายกระดาษและเงาฟุ้งสไตล์โฮมเบเกอรี่ญี่ปุ่น */
+.bakery-shadow {
+  box-shadow: 0 10px 30px -10px rgba(140, 98, 57, 0.12), 0 4px 10px -4px rgba(74, 55, 40, 0.06);
+}
+
+.bakery-card-hover {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.bakery-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px -12px rgba(140, 98, 57, 0.18), 0 6px 14px -4px rgba(74, 55, 40, 0.08);
+}
+
+/* พื้นผิวกระดาษวาดเขียนสีน้ำ */
+.watercolor-paper {
+  background-color: #FFFDF9;
+  background-image:
+    radial-gradient(rgba(140, 98, 57, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(234, 184, 160, 0.08) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* เทปกระดาษญี่ปุ่น (Washi Tape) */
+.washi-tape {
+  background: linear-gradient(
+    90deg,
+    rgba(234, 184, 160, 0.72) 0%,
+    rgba(242, 206, 187, 0.84) 50%,
+    rgba(234, 184, 160, 0.72) 100%
+  );
+  box-shadow: 0 2px 6px rgba(140, 98, 57, 0.12);
+}
+
+.washi-tape-caramel {
+  background: linear-gradient(
+    90deg,
+    rgba(216, 184, 152, 0.65) 0%,
+    rgba(229, 202, 174, 0.8) 50%,
+    rgba(216, 184, 152, 0.65) 100%
+  );
+  box-shadow: 0 2px 6px rgba(140, 98, 57, 0.12);
+}
+
+/* ซ่อน scrollbar แนวนอนบนมือถือแต่ยังเลื่อนได้ลื่น */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
